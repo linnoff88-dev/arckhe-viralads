@@ -1,38 +1,27 @@
-ï»¿# ê°Å¸Å½Â¯ AnêÂºncios Virais com IA
+[![arckhe-viralads — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-viralads/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# 🎯 Anúncios Virais com IA
 
+Curso completo no formato **ARCKHÉ AI** para público de meia-idade para frente:
+**encontrar, desconstruir e recriar anúncios que vendem** usando inteligência artificial.
 
-Curso completo no formato **ARCKHÉ AI** para pêÂºblico de meia-idade para frente:
-**encontrar, desconstruir e recriar anêÂºncios que vendem** usando inteligêÂªncia artificial.
+Baseado no método "caçar → estudar → lançar" (não reinvente a roda: copie o que já funciona)
+e no uso de UGC (conteúdo de gente comum), que converte ~10x mais que anúncio tradicional.
 
-Baseado no mêÂ©todo "caêÂ§ar ê¢â â estudar ê¢â â lanêÂ§ar" (nêÂ£o reinvente a roda: copie o que jêÂ¡ funciona)
-e no uso de UGC (conteêÂºdo de gente comum), que converte ~10x mais que anêÂºncio tradicional.
+## 🌐 Site publicado (GitHub Pages)
 
-## ê°Å¸ÅÂ Site publicado (GitHub Pages)
-
-https://linnoff88-dev.github.io/arckhe-/
+https://linnoff88-dev.github.io/arckhe-viralads/
 
 ## Estrutura
 
-- `index.html` ê¢â¬â landing page
-- **T1 êÂ· Fundamentos** (`curso/trilha1/`) ê¢â¬â por que UGC vende mais, mentalidade do caêÂ§ador, ciclo de vida do anêÂºncio
-- **T2 êÂ· CaêÂ§ar** (`curso/trilha2/`) ê¢â¬â bibliotecas grêÂ¡tis (Meta + TikTok), os 4 sinais de um campeêÂ£o, lista e download
-- **T3 êÂ· Desconstruir** (`curso/trilha3/`) ê¢â¬â as 5 dimensêÂµes, anêÂ¡lise quadro a quadro, catalogar padrêÂµes
-- **T4 êÂ· Criar** (`curso/trilha4/`) ê¢â¬â o fluxo com IA, ator e voz, realismo/variaêÂ§êÂµes/seguranêÂ§a
+- `index.html` — landing page
+- **T1 · Fundamentos** (`curso/trilha1/`) — por que UGC vende mais, mentalidade do caçador, ciclo de vida do anúncio
+- **T2 · Caçar** (`curso/trilha2/`) — bibliotecas grátis (Meta + TikTok), os 4 sinais de um campeão, lista e download
+- **T3 · Desconstruir** (`curso/trilha3/`) — as 5 dimensões, análise quadro a quadro, catalogar padrões
+- **T4 · Criar** (`curso/trilha4/`) — o fluxo com IA, ator e voz, realismo/variações/segurança
 
-4 trilhas êÂ· 12 mêÂ³dulos êÂ· 72 têÂ³picos êÂ· linguagem acessêÂ­vel, passo a passo.
+4 trilhas · 12 módulos · 72 tópicos · linguagem acessível, passo a passo.
 
 ## Como abrir localmente
 
-Basta abrir `index.html` no navegador. SêÂ£o pêÂ¡ginas HTML estêÂ¡ticas (Tailwind via CDN), sem build.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Basta abrir `index.html` no navegador. São páginas HTML estáticas (Tailwind via CDN), sem build.
